@@ -1,6 +1,6 @@
 // 航班路线元数据（不含轨迹点）
 // 此文件由 scripts/parse-flights.js 自动生成
-// 生成时间: 2026-02-04T12:29:42.703Z
+// 生成时间: 2026-03-22T00:34:55.815Z
 // 完整轨迹数据位于 /public/data/flights.json
 
 export interface FlightMeta {
@@ -18,9 +18,105 @@ export interface FlightMeta {
 
 export const flightsMeta: FlightMeta[] = [
   {
-    "id": "22.9.05-CZ8502",
+    "id": "19.02.08-G54811",
+    "flightNumber": "G54811",
+    "date": "19.02.08",
+    "route": "TCG-BPL",
+    "departure": "TCG",
+    "arrival": "BPL",
+    "aircraftReg": "B3251",
+    "aircraftType": "CRJ9",
+    "color": "#FF4500",
+    "pointsCount": 3
+  },
+  {
+    "id": "21.09.20-CZ6432",
+    "flightNumber": "CZ6432",
+    "date": "21.09.20",
+    "route": "BPL-URC",
+    "departure": "BPL",
+    "arrival": "URC",
+    "aircraftReg": "B5239",
+    "aircraftType": "B737",
+    "color": "#004B87",
+    "pointsCount": 55
+  },
+  {
+    "id": "21.09.20-CZ6548",
+    "flightNumber": "CZ6548",
+    "date": "21.09.20",
+    "route": "URC-WUH",
+    "departure": "URC",
+    "arrival": "WUH",
+    "aircraftReg": "B1402",
+    "aircraftType": "B738",
+    "color": "#004B87",
+    "pointsCount": 478
+  },
+  {
+    "id": "22.01.04-CZ3911",
+    "flightNumber": "CZ3911",
+    "date": "22.01.04",
+    "route": "WUH-URC",
+    "departure": "WUH",
+    "arrival": "URC",
+    "aircraftReg": "B1880",
+    "aircraftType": "A321",
+    "color": "#004B87",
+    "pointsCount": 322
+  },
+  {
+    "id": "22.01.05-CZ5431",
+    "flightNumber": "CZ5431",
+    "date": "22.01.05",
+    "route": "URC-BPL",
+    "departure": "URC",
+    "arrival": "BPL",
+    "aircraftReg": "B5281",
+    "aircraftType": "B737",
+    "color": "#004B87",
+    "pointsCount": 25
+  },
+  {
+    "id": "22.02.25-CZ3912",
+    "flightNumber": "CZ3912",
+    "date": "22.02.25",
+    "route": "URC-WUH",
+    "departure": "URC",
+    "arrival": "WUH",
+    "aircraftReg": "B30FX",
+    "aircraftType": "A320",
+    "color": "#004B87",
+    "pointsCount": 1587
+  },
+  {
+    "id": "22.02.25-CZ5432",
+    "flightNumber": "CZ5432",
+    "date": "22.02.25",
+    "route": "BPL-URC",
+    "departure": "BPL",
+    "arrival": "URC",
+    "aircraftReg": "B5241",
+    "aircraftType": "B737",
+    "color": "#004B87",
+    "pointsCount": 640
+  },
+  {
+    "id": "22.06.17-MU2613",
+    "flightNumber": "MU2613",
+    "date": "22.06.17",
+    "route": "WUH-URC",
+    "departure": "WUH",
+    "arrival": "URC",
+    "aircraftReg": "B205R",
+    "aircraftType": "B738",
+    "color": "#003366",
+    "pointsCount": 3368
+  },
+  {
+    "id": "22.09.05-CZ8502",
     "flightNumber": "CZ8502",
-    "date": "22.9.05",
+    "date": "22.09.05",
     "route": "BPL-WUH",
     "departure": "BPL",
     "arrival": "WUH",
@@ -54,9 +150,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 4607
   },
   {
-    "id": "23.2.17-CZ3912",
+    "id": "23.02.17-CZ3912",
     "flightNumber": "CZ3912",
-    "date": "23.2.17",
+    "date": "23.02.17",
     "route": "URC-WUH",
     "departure": "URC",
     "arrival": "WUH",
@@ -66,9 +162,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 4603
   },
   {
-    "id": "23.2.17-CZ5432",
+    "id": "23.02.17-CZ5432",
     "flightNumber": "CZ5432",
-    "date": "23.2.17",
+    "date": "23.02.17",
     "route": "BPL-URC",
     "departure": "BPL",
     "arrival": "URC",
@@ -78,9 +174,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 978
   },
   {
-    "id": "23.7.17-CZ8501",
+    "id": "23.07.17-CZ8501",
     "flightNumber": "CZ8501",
-    "date": "23.7.17",
+    "date": "23.07.17",
     "route": "WUH-BPL",
     "departure": "WUH",
     "arrival": "BPL",
@@ -90,9 +186,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 8069
   },
   {
-    "id": "23.8.22-CZ3912",
+    "id": "23.08.22-CZ3912",
     "flightNumber": "CZ3912",
-    "date": "23.8.22",
+    "date": "23.08.22",
     "route": "URC-WUH",
     "departure": "URC",
     "arrival": "WUH",
@@ -102,9 +198,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 5545
   },
   {
-    "id": "24.1.07-CZ6940",
+    "id": "24.01.07-CZ6940",
     "flightNumber": "CZ6940",
-    "date": "24.1.07",
+    "date": "24.01.07",
     "route": "WUH-URC",
     "departure": "WUH",
     "arrival": "URC",
@@ -114,9 +210,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 11209
   },
   {
-    "id": "24.3.01-CZ8204",
+    "id": "24.03.01-CZ8204",
     "flightNumber": "CZ8204",
-    "date": "24.3.01",
+    "date": "24.03.01",
     "route": "URC-WUH",
     "departure": "URC",
     "arrival": "WUH",
@@ -126,9 +222,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 9244
   },
   {
-    "id": "24.9.30-CZ6647",
+    "id": "24.09.30-CZ6647",
     "flightNumber": "CZ6647",
-    "date": "24.9.30",
+    "date": "24.09.30",
     "route": "WUH-NGB",
     "departure": "WUH",
     "arrival": "NGB",
@@ -210,9 +306,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 849
   },
   {
-    "id": "25.1.10-CZ3783",
+    "id": "25.01.10-CZ3783",
     "flightNumber": "CZ3783",
-    "date": "25.1.10",
+    "date": "25.01.10",
     "route": "WUH-HGH",
     "departure": "WUH",
     "arrival": "HGH",
@@ -222,9 +318,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 807
   },
   {
-    "id": "25.1.20-CZ2311",
+    "id": "25.01.20-CZ2311",
     "flightNumber": "CZ2311",
-    "date": "25.1.20",
+    "date": "25.01.20",
     "route": "CKG-URC",
     "departure": "CKG",
     "arrival": "URC",
@@ -234,9 +330,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 2333
   },
   {
-    "id": "25.2.05-EU2906",
+    "id": "25.02.05-EU2906",
     "flightNumber": "EU2906",
-    "date": "25.2.05",
+    "date": "25.02.05",
     "route": "KRY-BPL",
     "departure": "KRY",
     "arrival": "BPL",
@@ -246,9 +342,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 207
   },
   {
-    "id": "25.2.13-CZ3912",
+    "id": "25.02.13-CZ3912",
     "flightNumber": "CZ3912",
-    "date": "25.2.13",
+    "date": "25.02.13",
     "route": "URC-WUH",
     "departure": "URC",
     "arrival": "WUH",
@@ -258,9 +354,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 2217
   },
   {
-    "id": "25.8.05-MU2541",
+    "id": "25.08.06-MU2541",
     "flightNumber": "MU2541",
-    "date": "25.8.05",
+    "date": "25.08.06",
     "route": "CAN-WUH",
     "departure": "CAN",
     "arrival": "WUH",
@@ -270,9 +366,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 791
   },
   {
-    "id": "25.8.22-CZ3806",
+    "id": "25.08.22-CZ3806",
     "flightNumber": "CZ3806",
-    "date": "25.8.22",
+    "date": "25.08.22",
     "route": "XMN-CAN",
     "departure": "XMN",
     "arrival": "CAN",
@@ -282,9 +378,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 632
   },
   {
-    "id": "25.8.23-CZ3388",
+    "id": "25.08.23-CZ3388",
     "flightNumber": "CZ3388",
-    "date": "25.8.23",
+    "date": "25.08.23",
     "route": "CAN-CSX",
     "departure": "CAN",
     "arrival": "CSX",
@@ -294,9 +390,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 474
   },
   {
-    "id": "25.9.03-MU2613",
+    "id": "25.09.03-MU2613",
     "flightNumber": "MU2613",
-    "date": "25.9.03",
+    "date": "25.09.03",
     "route": "WUH-URC",
     "departure": "WUH",
     "arrival": "URC",
@@ -330,9 +426,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 1061
   },
   {
-    "id": "26.1.03-HU7067",
+    "id": "26.01.03-HU7067",
     "flightNumber": "HU7067",
-    "date": "26.1.03",
+    "date": "26.01.03",
     "route": "WUH-HRB",
     "departure": "WUH",
     "arrival": "HRB",
@@ -342,9 +438,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 2059
   },
   {
-    "id": "26.1.14-HU7664",
+    "id": "26.01.14-HU7664",
     "flightNumber": "HU7664",
-    "date": "26.1.14",
+    "date": "26.01.14",
     "route": "TAO-WUH",
     "departure": "TAO",
     "arrival": "WUH",
@@ -354,9 +450,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 1304
   },
   {
-    "id": "26.1.25-CZ6838",
+    "id": "26.01.25-CZ6838",
     "flightNumber": "CZ6838",
-    "date": "26.1.25",
+    "date": "26.01.25",
     "route": "NKG-URC",
     "departure": "NKG",
     "arrival": "URC",
@@ -366,9 +462,9 @@ export const flightsMeta: FlightMeta[] = [
     "pointsCount": 3516
   },
   {
-    "id": "26.1.26-CZ5431",
+    "id": "26.01.26-CZ5431",
     "flightNumber": "CZ5431",
-    "date": "26.1.26",
+    "date": "26.01.26",
     "route": "URC-BPL",
     "departure": "URC",
     "arrival": "BPL",
@@ -376,6 +472,54 @@ export const flightsMeta: FlightMeta[] = [
     "aircraftType": "B38M",
     "color": "#004B87",
     "pointsCount": 476
+  },
+  {
+    "id": "26.02.25-SC8712",
+    "flightNumber": "SC8712",
+    "date": "26.02.25",
+    "route": "URC-TNA",
+    "departure": "URC",
+    "arrival": "TNA",
+    "aircraftReg": "B7808",
+    "aircraftType": "B738",
+    "color": "#0066B3",
+    "pointsCount": 2260
+  },
+  {
+    "id": "26.02.26-SC8879",
+    "flightNumber": "SC8879",
+    "date": "26.02.26",
+    "route": "TNA-WUH",
+    "departure": "TNA",
+    "arrival": "WUH",
+    "aircraftReg": "B7808",
+    "aircraftType": "B738",
+    "color": "#0066B3",
+    "pointsCount": 1080
+  },
+  {
+    "id": "26.03.14-8L9850",
+    "flightNumber": "8L9850",
+    "date": "26.03.14",
+    "route": "WUH-KMG",
+    "departure": "WUH",
+    "arrival": "KMG",
+    "aircraftReg": "B7991",
+    "aircraftType": "B738",
+    "color": "#888888",
+    "pointsCount": 1502
+  },
+  {
+    "id": "26.03.16-8L9555",
+    "flightNumber": "8L9555",
+    "date": "26.03.16",
+    "route": "KMG-SJW",
+    "departure": "KMG",
+    "arrival": "SJW",
+    "aircraftReg": "B7989",
+    "aircraftType": "B738",
+    "color": "#888888",
+    "pointsCount": 1856
   }
 ];
 

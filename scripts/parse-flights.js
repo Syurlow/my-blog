@@ -48,17 +48,29 @@ function getAirlineColor(flightNumber) {
   return airlines[prefix]?.color || '#888888';
 }
 
+function normalizeDateParts(year, month, day) {
+  return `${year}.${String(month).padStart(2, '0')}.${String(day).padStart(2, '0')}`;
+}
+
+function extractDateFromTimestamp(timestamp) {
+  if (!timestamp) return null;
+
+  const match = timestamp.toString().match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
+  if (!match) return null;
+
+  return normalizeDateParts(match[1].slice(-2), match[2], match[3]);
+}
+
 // 解析文件名获取日期和航班号
 function parseFileName(filename) {
   // 格式: 22.12.15-3U8156.xlsx
-  const match = filename.match(/^(\d{2}\.\d{1,2}\.\d{1,2})-([A-Z0-9]+)\.xlsx$/i);
-  if (match) {
-    return {
-      date: match[1],
-      flightNumber: match[2].toUpperCase()
-    };
-  }
-  return null;
+  const match = filename.match(/^(\d{2})[.-](\d{1,2})[.-](\d{1,2})-([A-Z0-9]+)\.xlsx$/i);
+  if (!match) return null;
+
+  return {
+    date: normalizeDateParts(match[1], match[2], match[3]),
+    flightNumber: match[4].toUpperCase()
+  };
 }
 
 // 解析单个 Excel 文件
@@ -100,6 +112,7 @@ function parseFlightFile(filePath, fileInfo) {
     let route = '';
     let aircraftReg = '';
     let aircraftType = '';
+    let actualDate = '';
     
     for (let i = 1; i < data.length; i++) {
       const row = data[i];
@@ -120,6 +133,9 @@ function parseFlightFile(filePath, fileInfo) {
       }
       if (!aircraftType && colIndex.aircraftType >= 0 && row[colIndex.aircraftType]) {
         aircraftType = row[colIndex.aircraftType].toString();
+      }
+      if (!actualDate && colIndex.timestamp >= 0 && row[colIndex.timestamp]) {
+        actualDate = extractDateFromTimestamp(row[colIndex.timestamp]) || '';
       }
       
       points.push({
@@ -151,10 +167,15 @@ function parseFlightFile(filePath, fileInfo) {
       }
     }
     
+    const resolvedDate = actualDate || fileInfo.date;
+    if (actualDate && actualDate !== fileInfo.date) {
+      console.warn(`文件名日期与轨迹时间不一致，已使用轨迹日期: ${path.basename(filePath)} -> ${resolvedDate}`);
+    }
+
     return {
-      id: `${fileInfo.date}-${fileInfo.flightNumber}`,
+      id: `${resolvedDate}-${fileInfo.flightNumber}`,
       flightNumber: fileInfo.flightNumber,
-      date: fileInfo.date,
+      date: resolvedDate,
       route,
       departure,
       arrival,
